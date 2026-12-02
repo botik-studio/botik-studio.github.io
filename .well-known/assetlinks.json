@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.botik.phonesettings",
+      "sha256_cert_fingerprints": [
+        "E2:05:E7:08:40:19:4B:FB:7A:69:CA:EA:99:C6:7D:11:DC:91:5F:E0:02:6A:5D:8A:C1:68:7E:A1:AB:88:7A:89"
+      ]
+    }
+  }
+]
